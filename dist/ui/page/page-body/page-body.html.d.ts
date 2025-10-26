@@ -1,0 +1,2 @@
+declare const _default: "\n<ui-grid\n  @scroll=\"handleOnScroll\"\n  container\n  item\n  xs\n  class=\"ui-page-body\"\n  *bind:class=\"[\n    image && 'has-image'\n  ]\"\n>\n  <ui-grid\n    item\n    container\n    xs\n    *bind:direction=\"direction\"\n    class=\"ui-page-body-container\"\n    flex-wrap=\"nowrap\"\n  >\n    <slot name=\"image\"></slot>\n    <slot></slot>\n  </ui-grid>\n</ui-grid>\n";
+export default _default;

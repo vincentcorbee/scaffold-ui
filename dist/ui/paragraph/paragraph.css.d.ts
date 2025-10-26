@@ -1,0 +1,2 @@
+declare const _default: "\n:host {\n  --ui-paragraph-font-size: var(--ui-sys-typescale-body-large-font-size);\n  --ui-paragraph-line-height: var(--ui-sys-typescale-body-large-line-height);\n  --ui-paragraph-font-weight: var(--ui-sys-typescale-body-large-font-weight);\n}\np {\n  font-size: var(--ui-paragraph-font-size);\n  line-height: var(--ui-paragraph-line-height);\n  /* letter-spacing: var(--ui-sys-typescale-body-large-letter-spacing); */\n  font-weight: var(--ui-paragraph-font-weight);\n  margin-top: 0;\n}\n";
+export default _default;

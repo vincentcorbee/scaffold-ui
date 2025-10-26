@@ -1,0 +1,2 @@
+declare const _default: "\n<div class=\"ui-scaffold\" *bind:class=\"{ 'ui-scaffold--has-top-app-bar-small': hasTopAppBar }\">\n  <div class=\"ui-scaffold__top-app-bar\">\n    <slot name=\"top-app-bar\" @slotchange=\"onSlotChange\"></slot>\n  </div>\n\n  <div class=\"ui-scaffold__navigation-drawer\">\n    <slot name=\"navigation-drawer\"></slot>\n  </div>\n\n  <div class=\"ui-scaffold__navigation-rail\">\n    <slot name=\"navigation-rail\"></slot>\n  </div>\n\n  <div class=\"ui-scaffold__content\">\n    <slot></slot>\n  </div>\n</div>\n";
+export default _default;

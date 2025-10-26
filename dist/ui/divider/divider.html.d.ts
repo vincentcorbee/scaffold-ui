@@ -1,0 +1,2 @@
+declare const _default: "\n<li\n  *if=\"inList\"\n  role=\"separator\"\n  class=\"ui-divider ui-divider-list\"\n  *bind:class=\"['ui-divider--orientation-' + orientation, 'ui-divider--variant-' + variant]\"\n></li>\n<div\n  *else\n  role=\"separator\"\n  class=\"ui-divider\"\n  *bind:class=\"['ui-divider--orientation-' + orientation, 'ui-divider--variant-' + variant]\"\n></div>\n";
+export default _default;

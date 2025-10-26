@@ -1,0 +1,26 @@
+{
+  "name": "@digitalbranch/scaffold-ui",
+  "version": "1.0.0",
+  "description": "Scaffold ui library",
+  "main": "dist/index.js",
+  "private": true,
+  "scripts": {
+    "clean:parcel-cache": "rm -rf ./.parcel-cache",
+    "clean:dist": "rm -rf ./dist",
+    "clean": "pnpm clean:parcel-cache ; pnpm clean:dist",
+    "build": "pnpm clean && parcel build --no-scope-hoist --no-optimize lib/index.ts && tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.10.0",
+  "devDependencies": {
+    "@digitalbranch/app": "github.com:vincentcorbee/app",
+    "@parcel/transformer-typescript-types": "2.16.0",
+    "parcel": "^2.16.0",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "@digitalbranch/app": "*"
+  }
+}

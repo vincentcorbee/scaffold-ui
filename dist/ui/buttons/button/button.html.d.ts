@@ -1,0 +1,2 @@
+declare const _default: "\n<ui-base-button\n  class=\"ui-button\"\n  *bind:class=\"buttonClasses\"\n  *bind:type=\"type\"\n  *bind:disabled=\"disabled ? true : null\"\n  *bind:href=\"href\"\n  *bind:to=\"to\"\n  *bind:target=\"target\"\n  *ref=\"button\"\n>\n  <ui-ripple slot=\"ripple\"></ui-ripple>\n\n  <slot name=\"icon-start\" slot=\"icon-start\"></slot>\n\n  <slot name=\"icon-end\" slot=\"icon-end\"></slot>\n\n  <slot></slot>\n</ui-base-button>";
+export default _default;

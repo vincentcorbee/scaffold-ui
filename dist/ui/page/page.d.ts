@@ -1,0 +1,1 @@
+export declare const uiPage: import("@digitalbranch/app").ComponentConfig<unknown, import("@digitalbranch/app").MethodsOptions, import("@digitalbranch/app").ListnersOptions, import("@digitalbranch/app").ComputedOptions>;

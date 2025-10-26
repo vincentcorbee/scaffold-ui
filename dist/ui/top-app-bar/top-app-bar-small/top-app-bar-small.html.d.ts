@@ -1,0 +1,2 @@
+declare const _default: "\n<div class=\"ui-top-app-bar-small\">\n  <div class=\"ui-top-app-bar-small__container\">\n    <div class=\"ui-top-app-bar-small__leading-icon\">\n      <slot name=\"leading-icon\"/>\n    </div>\n    <div class=\"ui-top-app-bar-small__headline\">\n      <slot name=\"headline\"/>\n    </div>\n    <div class=\"ui-top-app-bar-small__trailing-icons\">\n      <slot name=\"trailing-icon\"/>\n    </div>\n  </div>\n  <slot name=\"divider\"/>\n</div>\n";
+export default _default;

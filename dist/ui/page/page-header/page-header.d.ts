@@ -1,0 +1,1 @@
+export declare const uiPageHeader: import("@digitalbranch/app").ComponentConfig<() => any, import("@digitalbranch/app").MethodsOptions, import("@digitalbranch/app").ListnersOptions, import("@digitalbranch/app").ComputedOptions>;

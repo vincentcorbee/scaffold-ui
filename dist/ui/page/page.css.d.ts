@@ -1,0 +1,2 @@
+declare const _default: "\n:host {\n  --ui-page-container-padding-top: calc(var(--ui-sys-unit) * 0);\n  --ui-page-container-pading-bottom: calc(var(--ui-sys-unit) * 0);\n\n  display: block;\n  height: 100%;\n}\n\n.ui-page {\n  height: 100%;\n}\n\n.ui-page-container {\n  height: 100%;\n  position: relative;\n  padding-top: var(--ui-page-container-padding-top);\n  padding-bottom: var(--ui-page-container-padding-bottom);\n}\n\n@media (display-mode: standalone) {\n  .ui-page,\n  .ui-page-container {\n    height: 100vh;\n    width: 100vw;\n  }\n}";
+export default _default;
